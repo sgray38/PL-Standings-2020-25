@@ -1,0 +1,2 @@
+# Where you want to hide files and directories from public view
+.env
